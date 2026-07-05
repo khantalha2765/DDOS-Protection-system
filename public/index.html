@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="DDoS Shield Pro - Enterprise-grade DDoS Protection Dashboard" />
+    
+    <!-- Favicon links -->
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    
+    <title>DDoS Shield Pro</title>
+    
+    <!-- Preconnect to important origins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Font loading -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Security headers -->
+    
+    <style>
+      /* Critical CSS */
+      body {
+        margin: 0;
+        font-family: 'Roboto', system-ui, sans-serif;
+      }
+      #root {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      .app-loading {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(135deg, #3f51b5 0%, #f50057 100%);
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Main React root element -->
+    <div id="root">
+      <!-- Loading fallback (will be replaced by React) -->
+      <div class="app-loading">
+        <div style="text-align: center">
+          <h1>DDoS Shield Pro</h1>
+          <p>Loading application...</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- NoScript fallback -->
+    <noscript>
+      <div style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #f44336;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        z-index: 9999;
+      ">
+        <div>
+          <h1>JavaScript Required</h1>
+          <p>This application requires JavaScript to function properly.</p>
+          <p>Please enable JavaScript in your browser settings.</p>
+        </div>
+      </div>
+    </noscript>
+  </body>
+</html>
